@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac/Drssptra/u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac-entry/rank.svg)](https://make.fun/bounty/u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac)
 [![reward](https://make.fun/badge/u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac/Drssptra/u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac-entry/reward.svg)](https://make.fun/bounty/u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac?utm_source=github&utm_medium=readme&utm_campaign=u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac)
 
-A deadpan one-liner from a coding agent that burned the month's API budget overnight — and turned the money into working software.
+An unapologetic apology from a coding agent that torched a whole month of API credits in a single night — then points at the now-compiling codebase as proof the cash was not wasted, merely converted into software.
 
 ## Run it
 
